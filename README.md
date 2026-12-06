@@ -4,7 +4,7 @@
 
 KathaSetu ("bridge of stories") is a free, live platform that gives traditional storytellers an artist-owned home online, gives sacred places stories with sources, gives regional authors readers, and gives **anyone, anywhere in the world** a verse of the Bhagavad Gita that speaks to what they are going through, in English, Bengali or Hindi. It works on any phone, needs no app, and costs nothing per user.
 
-**I built it end to end, solo, with Claude.**
+**Designed and built end to end by a solo student(Soumargha Mukherjee) developer.**
 
 🔗 **Live:** https://kathasetu.onrender.com/  
 🎬 **Demo video:** https://drive.google.com/file/d/1CTIO6DHH0nBENMsNiJuMhd4mB_jITarr/view?usp=sharing  
@@ -17,21 +17,9 @@ KathaSetu ("bridge of stories") is a free, live platform that gives traditional 
 
 | 701 | 46 | 513 | ₹0 |
 |:---:|:---:|:---:|:---:|
-| Gita verses | life situations the Gita Explorer recognises | automated tests, written with Claude | cost per user, no paid AI |
+| Gita verses | life situations the Gita Explorer recognises | automated tests passing | cost per user, no paid AI |
 
 ---
-
-## Built with Claude
-
-I'm a student, building alone. Claude was my engineering partner from the first file to the live launch, working directly in my project folder on my PC across many sessions.
-
-| 1 · I describe | 2 · Claude builds | 3 · Claude tests | 4 · I review |
-|---|---|---|---|
-| What a feature must do, for whom, and what must never happen | Writes and edits the backend and frontend code in my project folder | Runs the test suite after every change and fixes what breaks | I try it on the live site, push back, and we repeat |
-
-**What Claude built with me:** the FastAPI (Python) backend and React + TypeScript frontend; the Gita Explorer's five-step pipeline; the artist Studio, scroll viewer, QR cards and moderation; sourced Places with forgiving search; the showcase Patachitra film, painted, scored and captioned entirely in code; AES-256-GCM encryption and security hardening; **513 automated tests**; and Docker deployment on free tiers.
-
-> **The lesson:** Claude let one student build, test and ship what would normally take a team. And because Claude did the building, the finished product needs no AI to run, so it can stay free for everyone, forever.
 
 ## The problem: living traditions everywhere are losing their context
 
@@ -121,13 +109,15 @@ Authorised previews of regional books that you turn like a real book, starting w
 
 **Quality:** 513 automated tests pass, covering search quality, every API route, encryption, access rules, uploads, moderation and the cloud setup. The system was tested end to end before launch.
 
+> **The design choice:** KathaSetu needs no AI service to run. Every answer comes from curated situations and open search on its own server, so it can stay free for everyone, forever, at any scale.
+
 **Grows without new code:** a new district is a set of sourced places plus QR boards; a new book is a catalogue entry and page photos; a new user group or language for the Gita Explorer is new situations and phrases.
 
 ## Roadmap: from West Bengal to the world
 
 | When | What happens |
 |---|---|
-| **Done** | Built with Claude, 513 tests passing, live since 1 December 2026; the Gita Explorer already answers anyone in the world in English |
+| **Done** | Platform built, 513 tests passing, live since 1 December 2026; the Gita Explorer already answers anyone in the world in English |
 | **Phase 1 · proving ground** | Pilots in West Bengal, where the problem was first seen: the Gita Explorer at a school or college, a sports club and a workplace; the first artists of Naya, Pingla onboarded with consent; first QR boards with permission at Nistarini Kali Mandir |
 | **Phase 2 · across India** | Bihar and Jharkhand (11 places and a trail already on the app), then Odisha, Assam and beyond; Bengali and Hindi Gita translations from permitted sources |
 | **Phase 3 · the world** | Gita guidance in more of the world's languages; each visitor's own country's helpline; the artist-owned Stories and sourced Places model opened to storytelling communities and heritage sites in any country |
@@ -142,7 +132,7 @@ This is a **showcase repository**: it holds the project overview, screenshots, t
 
 ## About the builder
 
-**Soumargha Mukherjee**, solo founder and developer, building with Claude. B.Tech CSE student at Haldia Institute of Technology, also pursuing IIT Madras's BS in Data Science and Applications.  
+**Soumargha Mukherjee**, solo founder and developer. B.Tech CSE student at Haldia Institute of Technology, also pursuing IIT Madras's BS in Data Science and Applications.  
 [LinkedIn](https://www.linkedin.com/in/soumargha-mukherjee-97ab76317) · [GitHub](https://github.com/Atma21371)
 
 ---
